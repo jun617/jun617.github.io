@@ -11,37 +11,36 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+<!-- * Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+* M.S. in Jekyll, GitHub University, 2014 -->
+* B.S. in Computer Science and Engineering, Sogang University, 2025
+  * GPA: 3.94 / 4.5, Cum Laude
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* September 2024 - April 2025: Research Assistant
+  * Korean University
+  * Duties included:
+    * Contributed to industry–academia collaboration project “Real-time Airflow Analysis and its Visualization in AR” (LG Electronics, October 2024–April 2025)
+      * Implemented system integration between Unity (Meta Quest 3) and a Python-based 6DoF tracking module via TCP/IP communication
+  * Supervisor: Professor Han
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* C, C#(Unity), Python
+  
+Certification
+======
+* English Proficiency
+  * TEPS: 426 (August 2025)
+  * TOEIC: 950 (May 2024)
+* 정보처리기능사 (October 2019)
+  
+Awards
+======
+* Academic Excellence Award - Top 5% of 2018 Spring Semester, Sogang University, November 2018
 
-Publications
+<!-- Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -57,8 +56,11 @@ Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+  {% endfor %}</ul> -->
   
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* President, CCC, Sogang University, Fall 2022 - Spring 2023
+  - Led club operations and coordinated member activities
+  - Organized events and managed team collaboration
+- Completed mandatory military service, February 2020 - August 2021
