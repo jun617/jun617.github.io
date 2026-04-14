@@ -60,7 +60,7 @@ Teaching
   
 Service and leadership
 ======
-* President, CCC, Sogang University, Fall 2022 - Spring 2023
+<!-- * President, CCC, Sogang University, Fall 2022 - Spring 2023
   - Led club operations and coordinated member activities
-  - Organized events and managed team collaboration
-- Completed mandatory military service, February 2020 - August 2021
+  - Organized events and managed team collaboration -->
+* Completed mandatory military service, February 2020 - August 2021
